@@ -20,3 +20,15 @@ The computational analyses presented in the manuscript include:
 Detailed mathematical derivations, theoretical background, model assumptions, and parameter justification are provided in **THEORETICAL FRAMEWORK.pdf**.
 
 The repository contains the Python implementation used to generate the computational analyses presented in the accompanying manuscript.
+
+## Usage
+
+Run the model using:
+
+```bash
+python model.py --fasta proteins.fasta
+```
+
+Replace `proteins.fasta` with your own FASTA file containing the protein sequences to be analyzed.
+
+The script generates the model predictions and reproduces the figures presented in the manuscript.
